@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Marketing Agent",
+  "description": "AI-powered Social Media Marketing Agent for brands and small businesses. Generate 7-day posting calendars, brand briefs, captions, hashtag strategies, and interactive social post previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
